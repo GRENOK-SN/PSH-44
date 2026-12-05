@@ -31,7 +31,7 @@
 
 * [«Российская газета» — Новый беспилотный транспортер для эвакуации раненых проходит испытания](https://rg.ru/2024/02/01/novyj-bespilotnyj-transporter-dlia-evakuacii-ranenyh-prohodit-ispytaniia.html)
 * [ОТВ-Прим — Телерепортаж об испытаниях транспортёра ПШ-56 на полигоне ТОФ](https://otvprim.tv/news/obshchestvo/samodelniy-transportyor-prokhodit-ispitaniya-na-poligone-beregovikh-voysk-tof/?sphrase_id=9402469)
-* [РИА VladNews — «Просто чудо!»: «помогатор» от приморского изобретателя](https://vladnews.ru)
+* [РИА VladNews — «Просто чудо!»: «помогатор» от приморского изобретателя]([https://vladnews.ru](https://vladnews.ru/2024-03-23/233588/prosto_chudo))
 * [Приморье 24 — Публикация об изобретении Сергея Гренка](https://primorye24.ru)
 * [ФедералПресс — Изобретение приморца оценили на полигоне и в полевых условиях](https://fedpress.ru)
 
