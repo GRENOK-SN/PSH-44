@@ -81,7 +81,7 @@
 
 ## Сообщество и развитие проекта
 
-* **Канал YouYube:** https://www.youtube.com/@grenok_sn
+* **Канал YouTube:** https://www.youtube.com/@grenok_sn
 
 * **Канал Telegram:** [ГРЕНОК · Гусеничные платформы](https://t.me/grenok_sn)
 
