@@ -158,4 +158,4 @@
 - **Канал Telegram:** [ГРЕНОК · Гусеничные платформы](https://t.me/grenok_sn)
 - **Канал в MAX:** [ГРЕНОК · Гусеничные платформы](https://max.ru/join/vPhMAtCs8qkR2ZsVjwupNEXhPTWzjtD8QVd7Ifhov8k)
 
-Развёрнутое описание, требования и смета — в `EDUCATION.md`.
+Развёрнутое описание, требования и смета — в `ОБРАЗОВАНИЕ.md`.
