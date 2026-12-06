@@ -108,7 +108,6 @@
 - [ОТВ-Прим — Телерепортаж об испытаниях транспортёра ПШ-56 на полигоне ТОФ](https://otvprim.tv/news/obshchestvo/samodelniy-transportyor-prokhodit-ispitaniya-na-poligone-beregovikh-voysk-tof/?sphrase_id=9402469)
 -  [ОТВ-Прим — Изобретатель из Приморья собрал самоходную установку](https://otvprim.tv/news/obshchestvo/izobretatel-iz-primorya-sobral-samokhodnuyu-ustanovku/?sphrase_id=8284398)
 - [РИА VladNews — «Просто чудо!»: «помогатор» от приморского изобретателя](https://vladnews.ru/2024-03-23/233588/prosto_chudo)
-- [Приморье 24 — Публикация об изобретении Сергея Гренка](https://primorye24.ru)
 - [ФедералПресс — Изобретение приморца оценили на полигоне и в полевых условиях](https://fedpress.ru/news/25/society/3306442)
 
 ---
