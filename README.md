@@ -155,6 +155,7 @@
 **Бесплатная поддержка:** разбор комплекта с преподавателем, ответы на вопросы,
 проверка вашей компоновки. 
 - **GitHub:** [github.com/GRENOK-SN/PSH-44](https://github.com/GRENOK-SN/PSH-44)
+- **Сообщество ВКонтакте:** [ГРЕНОК · Гренок Сергей Николаевич](https://vk.ru/club240497119)
 - **Канал Telegram:** [ГРЕНОК · Гусеничные платформы](https://t.me/grenok_sn)
 - **Канал в MAX:** [ГРЕНОК · Гусеничные платформы](https://max.ru/join/vPhMAtCs8qkR2ZsVjwupNEXhPTWzjtD8QVd7Ifhov8k)
 
