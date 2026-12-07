@@ -104,6 +104,8 @@
 
 Предыдущая модель линейки — транспортёр **ПШ-56 («Помогатор»)** — проходила испытания на полигоне Тихоокеанского флота. О ней выходили материалы в федеральной и региональной прессе и на телевидении:
 
+- [ТАСС — В Приморье проводят испытания беспилотного транспортера для эвакуации раненых](https://tass.ru/armiya-i-opk/19872129)
+- [РИМ3 — Изобретатель из Приморья создал беспилотный транспортер ПШ-56](https://rim3.ru/avtonovosti/bespilotniki/izobretatel-iz-primorya-sozdal-bespilotnyy-transporter-psh-56-dlya-evakuatsii-ranennykh-s-polya-boya/)
 - [«Российская газета» — Новый беспилотный транспортер для эвакуации раненых проходит испытания](https://rg.ru/2024/02/01/novyj-bespilotnyj-transporter-dlia-evakuacii-ranenyh-prohodit-ispytaniia.html)
 - [ОТВ-Прим — Телерепортаж об испытаниях транспортёра ПШ-56 на полигоне ТОФ](https://otvprim.tv/news/obshchestvo/samodelniy-transportyor-prokhodit-ispitaniya-na-poligone-beregovikh-voysk-tof/?sphrase_id=9402469)
 -  [ОТВ-Прим — Изобретатель из Приморья собрал самоходную установку](https://otvprim.tv/news/obshchestvo/izobretatel-iz-primorya-sobral-samokhodnuyu-ustanovku/?sphrase_id=8284398)
