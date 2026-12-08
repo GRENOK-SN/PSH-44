@@ -4,7 +4,7 @@
 **Место:** г. Арсеньев, Приморский край  
 **Версия:** Ревизия A · документация открыта  
 **Лицензия:** CERN-OHL-S-2.0 (железо) · CC BY-SA 4.0 (документация) — см. раздел «Лицензии»
-<img width="574" height="703" alt="Скриншот 08-12-2026 172239" src="https://github.com/user-attachments/assets/c0f74d4c-464f-4485-b22e-f0da2b346b10" />
+<img width="532" height="278" alt="Скриншот 08-12-2026 174954" src="https://github.com/user-attachments/assets/76b488a6-1bfa-4713-9911-b9a49eed23a6" />
 
 ---
 
