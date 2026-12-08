@@ -5,8 +5,7 @@
 **Версия:** Ревизия A · документация открыта  
 **Лицензия:** CERN-OHL-S-2.0 (железо) · CC BY-SA 4.0 (документация) — см. раздел «Лицензии»
 
-<img width="745" height="491" alt="Скриншот 08-12-2026 180149" src="https://github.com/user-attachments/assets/1b54de67-3b9d-47d3-9ab3-665d13476dc4" />
-
+<img width="1500" height="1125" alt="machine-hero" src="https://github.com/user-attachments/assets/eb96c9a2-12ea-43cf-bffb-f9a7ab98f94d" />
 
 ---
 
