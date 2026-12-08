@@ -200,3 +200,7 @@
 - **Канал в MAX:** [ГРЕНОК · Гусеничные платформы](https://max.ru/join/vPhMAtCs8qkR2ZsVjwupNEXhPTWzjtD8QVd7Ifhov8k)
 
 Развёрнутое описание, требования и смета — в [`ОБРАЗОВАНИЕ.md`](ОБРАЗОВАНИЕ.md).
+
+<img width="330" height="380" alt="Скриншот 08-12-2026 174650" src="https://github.com/user-attachments/assets/f3fb7b48-d0da-46d3-a652-470333cfaa1c" />
+<img width="1116" height="950" alt="9eb877bf-347f-4bbb-927a-3089730a5b7d" src="https://github.com/user-attachments/assets/709e3070-43fb-4736-af25-61d97ff78a6d" />
+
