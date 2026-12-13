@@ -1,15 +1,26 @@
 # ТРУДЯГА ПШ-44 · открытая гусеничная платформа
 
-**Разработчик:** ГРЕНОК · Сергей Николаевич Гренок  
-**Место:** г. Арсеньев, Приморский край  
-**Версия:** Ревизия A · документация открыта  
-**Лицензия:** CERN-OHL-S-2.0 (железо) · CC BY-SA 4.0 (документация) — см. раздел «Лицензии»
-
-<img width="1500" height="1125" alt="machine-hero" src="https://github.com/user-attachments/assets/eb96c9a2-12ea-43cf-bffb-f9a7ab98f94d" />
+<img src="https://github.com/user-attachments/assets/eb96c9a2-12ea-43cf-bffb-f9a7ab98f94d" width="100%" alt="Трудяга ПШ-44 — гусеничная платформа в мастерской" />
 
 *Машина собрана в мастерской ГРЕНОК. Печатные узлы и детали — [grenok3d.ru](https://grenok3d.ru).*
 
+> **Открытая гусеничная платформа на серийных гусеницах «Муравей».** 120 кг · 150 кг груза · DXF-комплект, BOM и порядок сборки — в этом репозитории.
+
+[![License: CERN-OHL-S-2.0](https://img.shields.io/badge/железо-CERN--OHL--S--2.0-blue)](LICENSE-HARDWARE)
+[![Docs: CC BY-SA 4.0](https://img.shields.io/badge/документация-CC%20BY--SA%204.0-lightgrey)](LICENSE)
+[![YouTube](https://img.shields.io/badge/YouTube-испытания-red?logo=youtube&logoColor=white)](https://www.youtube.com/@grenok_sn)
+[![Telegram](https://img.shields.io/badge/Telegram-обновления-2CA5E0?logo=telegram&logoColor=white)](https://t.me/grenok_sn)
+[![MAX](https://img.shields.io/badge/MAX-ГРЕНОК-8B5CF6)](https://max.ru/join/vPhMAtCs8qkR2ZsVjwupNEXhPTWzjtD8QVd7Ifhov8k)
+[![GitHub](https://img.shields.io/badge/GitHub-PSH--44-black?logo=github&logoColor=white)](https://github.com/GRENOK-SN/PSH-44)
+
+**Разработчик:** ГРЕНОК · Сергей Николаевич Гренок  
+**Место:** г. Арсеньев, Приморский край  
+**Версия:** Ревизия A · документация открыта
+
+**Содержание:** [Характеристики](#характеристики) · [О проекте](#о-проекте) · [Что в комплекте](#что-в-комплекте) · [Печать узлов](#печать-узлов-самостоятельно-или-на-заказ) · [Как собрать](#как-собрать) · [Доработки](#как-внести-доработку) · [Лицензии](#лицензии) · [Экосистема](#экосистема-проекта)
+
 ---
+
 
 ## Характеристики
 
@@ -69,8 +80,6 @@
 
 ---
 
----
-
 ## Печать узлов: самостоятельно или на заказ
 
 Часть конструкции ПШ-44 — не металл, а печатные детали: кондукторы подшипников и сверления, заглушки осей, корпуса АКБ и электроники. Всего **9 3D-печатных узлов**. Их можно напечатать у себя или заказать готовыми.
@@ -108,14 +117,6 @@
 
 > **Не заменяйте металлические детали пластиковыми.** Кондукторы и корпуса — можно. Силовые узлы — нельзя: это отказ конструкции и риск травмы.
 
-### Каналы проекта
-
-[![YouTube](https://img.shields.io/badge/YouTube-испытания_ПШ--44-red?logo=youtube&logoColor=white)](https://www.youtube.com/@grenok_sn)
-[![Telegram](https://img.shields.io/badge/Telegram-чертежи_и_обновления-2CA5E0?logo=telegram&logoColor=white)](https://t.me/grenok_sn)
-[![MAX](https://img.shields.io/badge/MAX-ГРЕНОК-8B5CF6)](https://max.ru/join/vPhMAtCs8qkR2ZsVjwupNEXhPTWzjtD8QVd7Ifhov8k)
-[![GitHub](https://img.shields.io/badge/GitHub-PSH--44-black?logo=github&logoColor=white)](https://github.com/GRENOK-SN/PSH-44)
-
-Испытания, новые сборки и ревизии чертежей — в видео и канале. Вопросы по сборке — Issues на GitHub или Telegram.
 
 ---
 
