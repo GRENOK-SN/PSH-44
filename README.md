@@ -2,7 +2,16 @@
 
 <img src="https://github.com/user-attachments/assets/eb96c9a2-12ea-43cf-bffb-f9a7ab98f94d" width="33%" alt="Трудяга ПШ-44 — гусеничная платформа в мастерской" />
 
-*Машина собрана в мастерской ГРЕНОК. Печатные узлы и детали — [grenok3d.ru](https://grenok3d.ru).*
+<div align="center">
+
+### 🖨 Печатные узлы ПШ-44 — маркетплейс 3D-печати ГРЕНОК 3D по всей России
+
+**Печатаем детали в вашем городе. Доставка в 88 000+ ПВЗ Ozon — от Калининграда до Владивостока.**
+
+[![Заказать печать](https://img.shields.io/badge/📦_ЗАКАЗАТЬ_ПЕЧАТЬ-grenok3d.ru-0ea5e9?style=for-the-badge)](https://grenok3d.ru/technika)
+[![Свой принтер](https://img.shields.io/badge/🖨_СВОЙ_ПРИНТЕР_—_80%25_заказа-grenok3d.ru-22c55e?style=for-the-badge)](https://grenok3d.ru/masters)
+
+</div>
 
 > **Открытая гусеничная платформа на серийных гусеницах «Муравей».** 120 кг · 150 кг груза · DXF-комплект, BOM и порядок сборки — в этом репозитории.
 
