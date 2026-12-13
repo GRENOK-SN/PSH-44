@@ -57,3 +57,21 @@
 2. Отведите задний рычаг максимально вперёд: в этом положении гусеница свободно надевается на катки и звёзды без лишних усилий.
 3. После надевания гусеницы с усилием проверните задний рычаг назад до штатного положения: он сам выберет слабину и натянет гусеницу.
 4. Установите пружину на задний рычаг для работы амортизации.
+
+---
+
+## Кондукторы и печатные узлы
+
+Отверстия под 205-е подшипники и сверление балок удобнее выполнять по печатному кондуктору: он задаёт геометрию на всю партию и убирает перекос.
+
+- Готовый комплект печатных узлов (9 позиций, PETG/ABS/Nylon, доставка в ПВЗ Ozon): **[grenok3d.ru/technika](https://grenok3d.ru/technika)**
+- Есть свой принтер? Подключите его к сети печати ГРЕНОК 3D — доход **80 % от суммы печати**: **[grenok3d.ru/masters](https://grenok3d.ru/masters)**
+
+> **Кондукторы, заглушки и корпуса печатаются. Вал, звёздочки, катки и рама — только металл.** Пластик в силовых узлах не заменяет сталь.
+
+### Каналы проекта
+
+[![YouTube](https://img.shields.io/badge/YouTube-испытания_ПШ--44-red?logo=youtube&logoColor=white)](https://www.youtube.com/@grenok_sn)
+[![Telegram](https://img.shields.io/badge/Telegram-обновления_чертежей-2CA5E0?logo=telegram&logoColor=white)](https://t.me/grenok_sn)
+[![MAX](https://img.shields.io/badge/MAX-ГРЕНОК-8B5CF6)](https://max.ru/join/vPhMAtCs8qkR2ZsVjwupNEXhPTWzjtD8QVd7Ifhov8k)
+[![GitHub](https://img.shields.io/badge/GitHub-PSH--44-black?logo=github&logoColor=white)](https://github.com/GRENOK-SN/PSH-44)
