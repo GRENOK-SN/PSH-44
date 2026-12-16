@@ -13,6 +13,24 @@
 
 </div>
 
+<div align="center">
+
+## 🖨 У вас есть 3D-принтер?
+
+### Начните зарабатывать прямо сейчас
+
+**Печатайте заказы по всей России. До 80 % от заказа — вам.**
+
+[![Стать мастером](https://img.shields.io/badge/🧪_СТАТЬ_МАСТЕРОМ-80%25_заказа-22c55e?style=for-the-badge)](https://grenok3d.ru/masters)
+[![Калькулятор](https://img.shields.io/badge/📐_Калькулятор_печати-grenok3d.ru-0ea5e9?style=for-the-badge)](https://grenok3d.ru/calc)
+[![Сайт ГРЕНОК 3D](https://img.shields.io/badge/🌐_ГРЕНОК_3D-grenok3d.ru-0ea5e9?style=for-the-badge)](https://grenok3d.ru)
+
+**Как это работает:** регистрация → анкета → проверка → заказы в вашем городе → печать → выплата 80 %.
+
+</div>
+
+
+
 > **Открытая гусеничная платформа на серийных гусеницах «Муравей».** 120 кг · 150 кг груза · DXF-комплект, BOM и порядок сборки — в этом репозитории.
 
 [![License: CERN-OHL-S-2.0](https://img.shields.io/badge/железо-CERN--OHL--S--2.0-blue)](LICENSE-HARDWARE)
