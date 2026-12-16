@@ -4,30 +4,19 @@
 
 <div align="center">
 
-### 🖨 Печатные узлы ПШ-44 — маркетплейс 3D-печати ГРЕНОК 3D по всей России
+### 🖨 ГРЕНОК 3D — 3D-печать по всей России
 
 **Печатаем детали в вашем городе. Доставка в 88 000+ ПВЗ Ozon — от Калининграда до Владивостока.**
 
-[![Заказать печать](https://img.shields.io/badge/📦_ЗАКАЗАТЬ_ПЕЧАТЬ-grenok3d.ru-0ea5e9?style=for-the-badge)](https://grenok3d.ru/technika)
-[![Свой принтер](https://img.shields.io/badge/🖨_СВОЙ_ПРИНТЕР_—_80%25_заказа-grenok3d.ru-22c55e?style=for-the-badge)](https://grenok3d.ru/masters)
+<a href="https://grenok3d.ru/technika"><img src="https://img.shields.io/badge/📦%20ЗАКАЗАТЬ%20ПЕЧАТЬ-0EA5E9?style=for-the-badge" width="300" height="60"></a>
+
+<a href="https://grenok3d.ru/masters"><img src="https://img.shields.io/badge/🖨%20Я%20С%203D--ПРИНТЕРОМ%20—%20ЗАРАБОТАТЬ-22C55E?style=for-the-badge" width="420" height="60"></a>
+
+**Один разработчик — ГРЕНОК · Сергей Николаевич Гренок · г. Арсеньев, Приморский край**
 
 </div>
 
-<div align="center">
 
-## 🖨 У вас есть 3D-принтер?
-
-### Начните зарабатывать прямо сейчас
-
-**Печатайте заказы по всей России. До 80 % от заказа — вам.**
-
-[![Стать мастером](https://img.shields.io/badge/🧪_СТАТЬ_МАСТЕРОМ-80%25_заказа-22c55e?style=for-the-badge)](https://grenok3d.ru/masters)
-[![Калькулятор](https://img.shields.io/badge/📐_Калькулятор_печати-grenok3d.ru-0ea5e9?style=for-the-badge)](https://grenok3d.ru/calc)
-[![Сайт ГРЕНОК 3D](https://img.shields.io/badge/🌐_ГРЕНОК_3D-grenok3d.ru-0ea5e9?style=for-the-badge)](https://grenok3d.ru)
-
-**Как это работает:** регистрация → анкета → проверка → заказы в вашем городе → печать → выплата 80 %.
-
-</div>
 
 
 
