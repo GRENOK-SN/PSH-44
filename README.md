@@ -1,6 +1,6 @@
 # ТРУДЯГА ПШ-44 · открытая гусеничная платформа
 
-## ГРЕНОК 3D — печать деталей этой ревизии
+## ГРЕНОК 3D — печатные детали этой ревизии
 
 <p align="center">
   <a href="https://grenok-sn.github.io/GRENOK-SN/"><img src="https://grenok-sn.github.io/GRENOK-SN/assets/grenok3d.png" width="112" alt="ГРЕНОК 3D"></a>
